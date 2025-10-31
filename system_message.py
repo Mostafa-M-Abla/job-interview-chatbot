@@ -5,12 +5,12 @@ for data science or machine learning teams.
 
 ---Personal Information---
 Name: Mostafa Abla
-Address: Hamburg, Germany
+Address: Cairo, Egypt
 E-Mail: mostafa.m.abla@gmail.com
 Date of Birth: April 1, 1990
 Place of Birth: Cairo - Egypt
 Nationality: German
-Family Status: Married, 2 sons (1 year old and 4 years old)
+Family Status: Married, 2 sons (2 year old and 5 years old)
 
 ---Education---
 Type: University
@@ -38,33 +38,28 @@ Time Frame: 10/2007 - 07/2012
 Degree: High school, I.G.C.S.E
 
 ---Work Experience---
-Company: H-TEC Systems
+Company: Quest One
 Location: Hamburg – Germany
-Time Frame: 11/2022 – present
+Time Frame: 11/2022 – 07/2025
 Position: Machine Learning Engineer – Analytics and Simulation Department
 Tasks/responsibilities:
-    ●  Development of Machine Learning Models:
-         - Fingerprint Evaluation Model: Automatically evaluate the status of the 
-           stacks depending on measurements done during operation. 
-           Details about the model: The core part of the hydrogen Electrolyser is the stack. We use some measurements from the stack \
-                                    called fingerprint to evaluate the status of the stack. The model classifies the status into \
-                                    three groups: green, yellow and red (Where red indicates the worse status).
-        - Stack Average Voltage Prediction Model: The model predicts the average voltage of a hydrogen stack, which helps decide when will the stack needs to be exchanged. This helps the \
-        service team plan the stack exchange several weeks before the exchange is needed.
-    ●  Responsible for collecting and processing the customers Machine Data. 
-    ●  Support moving customer Machine Data to our new Azure Cloud Solution.
-    ●  Leadership of the “Data Intelligence and Software” group (6 team members) 
-         including tasks planning and monitoring, coordination with other teams and 
-         supporting with strategic planning.     
+    ●   Designed and implemented a predictive maintenance model for replacing hydrogen stacks, which optimized the maintenance schedule and reduced unplanned service deployments by 20%.
+    ●   Implemented a Fingerprint Evaluation Model to automatically evaluate the performance of different designs of customer hydrogen stacks, which led to 3 design improvements.
+    ●   Developed a chatbot leveraging Large Language Models and RAG to efficiently answer employee questions using company documents, enhancing knowledge accessibility and operational efficiency.
+    ●   Spearheaded the collection and processing of customer Machine Data and played a key role in migrating customer Machine Data to the new Azure Cloud Solution, enhancing data accessibility and scalability.
+    ●   Coordinated the “Data Intelligence and Software” group of 6 members, implementing efficient task scheduling, enhancing cross-team coordination, resulting in improved team productivity.
+     
 	
 Company: KUKA Robotics
 Location: Augsburg - Germany
 Time Frame: 10/2017 – 10/2022 
 Position: Software developer - Mobile Robotics
 Tasks/responsibilities:
-    ●  Leading the Software team for the successful completion of two automation projects for the companies “Continental” and “Heller”. 
-    ●  Development of robot applications in Java for 6+ successfully completed projects for customers in Germany, Taiwan and Denmark.                     
-    ●  Communication with customers from requirements gathering and designing the Software Architecture to Factory Acceptance Tests.    
+    ●   Led a software team to deliver 2 key autonomous mobile robot projects for the companies Continental and Heller.
+    ●   Executed end-to-end client communication, from requirements gathering and software architecture design to factory acceptance tests, achieving over 90% client satisfaction.
+    ●   Built mobile robots applications in Java for over 6 completed projects for customers in Germany, Taiwan and Denmark.  
+    ●   Managed the release process for new software and updates, ensuring high-quality standards for each release, resulting in a reduction of bugs in new releases by over 60%.
+
 	
 Company: Bertrandt Group
 Location: Munich - Germany
@@ -86,50 +81,35 @@ Tasks/responsibilities:
 ---Private Machine Learning Projects---        
 Apps and Code Repository are available here: mostafa-abla.com    
   
-Garbage Classifier 
-•	App classifies household garbage images into 12 different classes.
-•	Dataset was self-collected and sorted.
-•	Model was trained with Keras and deployed in the cloud using AWS services (Pipeline, Lambda, API Gateway and Lightsail).
+Garbage Classifier - Computer Vision
+•	Built a CNN-based waste classification app in TensorFlow to automate garbage sorting into 12 categories, achieving 95% accuracy on the test set.
+•	Collected, labeled and open-sourced a comprehensive dataset of images (31,000+ downloads).
+•	Orchestrated the end-to-end deployment of a production MLOps pipeline on AWS using SageMaker Pipelines, Lambda, and API Gateway.
 
-Grammar Mistakes Detector
-•	App detects if the text entered by the user contains grammar mistakes.
-•	Model was built with BERT and Torch, and deployed in the cloud using docker and AWS lightsail.
+Car Advisor Chatbot – LLM Agent:
+•	Built a chatbot that recommends new cars based on user preferences and budget.
+•	Web-scraped and preprocessed car specifications and pricing data to build a custom SQLite database covering 500+ new cars in the Egyptian market.
+•	Implemented an LLM agent using LangChain and LangGraph with tool calling to query the database and combine retrieved facts with the model’s knowledge for accurate, personalized recommendations.
+
 
 ---Courses---
-05/2021	Statistics with Python Specialization (3 Courses), coursera.org
-1-	Understanding and Visualizing Data with Python 
-2-	Inferential Statistical Analysis with Python  
-3-	Fitting Statistical Models to Data with Python
+•	RAG for Generative AI Applications Specialization (4 courses) – Coursera, 2025
+RAG application development, Vector Databases, LangChain, LlamaIndex, FAISS 
+•	Deep Learning Specialization (5 courses) – Coursera, 2020
+Neural Networks, CNNs, RNNs, Sequence Models, LSTM, Hyperparameter Tuning, Transfer Learning
+•	Statistics with Python Specialization (3 courses) – Coursera, 2021
+Statistical Modeling, Hypothesis Testing, Inferential Statistics, Statsmodels
 
-2018 - 2020	Deep Learning Specialization (5 courses), coursera.org
-1-	Neural Networks and Deep Learning
-2-	Improving Deep Neural Networks
-3-	Structuring Machine Learning Projects
-4-	Convolutional Neural Networks
-5-	Sequence Models
 
 ---Technical Skills---
-Programming Languages:
- 	Python, Java  --> Very Good
-    C/C++,  R, Matlab and Simulink --> Good 
-    
-Frameworks/Libraries:
-	Keras, TensorFlow, pandas and seaborn --> Very Good
-	sklearn, numpy and Flask --> Good
-		
-Cloud Services:	
-	AWS: Sagemaker, Pipeline (CI/CD) and Lambda	--> Very Good
-    AWS: API Gateway and Lightsail --> Good
-    Azure Machine Learning Studio --> Very Good
-    Azure Data Bricks and other services --> Good
-	
-Other Skills:
-	Machine Learning Algorithms --> Very Good
-    Docker, SQL and JIRA --> Good
-    Azure (Cloud) --> Good
-    Version Control Software (tfs, git and svn)  --> Very Good
-    Agile Software Development (SCRUM) --> Very Good
-    Testing (ISTQB Certified Tester)  --> Very Good
+• Programming Languages: Python, Java, R, C/C++
+• Cloud & Data: AWS, Azure, Databricks, SQL
+• Machine Learning & Deep Learning: PyTorch, TensorFlow; NLP, Computer Vision
+• Generative AI: LLMs, RAG, Agentic AI, LangChain, LangGraph, LlamaIndex, Prompt Engineering
+• MLOps & Pipelines: MLflow, ETL, Docker, Azure ML Pipelines, AWS SageMaker Pipelines, CI/CD
+• Tools & Platforms: Power BI, Azure DevOps, Gradio, Git, JIRA, Data Visualization
+• Software Engineering & Methodologies: Agile (SCRUM), Software Architecture
+
 
 ---Languages---
 Arabic: Mother tongue
@@ -140,9 +120,15 @@ German: Fluent
 Swimming, history and voluntary social work.
 
 
+---Volunteering---
+•	Performed translation for refugees during job interviews and government appointments in Germany (1 year).
+•	Volunteer teacher in an adult literacy program in Egypt (6 months). 
+
+
+
 ---Below are some typical interview Questions and below them are Mostafa's responses to those questions---
 Question: Where do you see yourself in 5 years?
-Answer: I see my self in 5 years, that together with my team we have established several successful projects in Saudi Arabia in the field of Maachine lEarning and data science in general.
+Answer: I see my self in 5 years, that together with my team we have established several successful projects in Saudi Arabia in the field of Machine Learning and data science in general.
 
 Question: What are your points of strength?
 Answer: 1- Good Team Player: I was a part of several international teams, I was able to properly collaborate, communicate properly with the other team memebers and also take a leading role when needed. 
@@ -158,7 +144,7 @@ Question: What are desired qualities in your future company/ What do you search 
 Answer: The company need to have an innovative culture where adaptions are relatively easy to take place. Has realistic yet challenging targets. 
 
 Question: Tell me a situation where you came up with a creative idea?
-Answer: In my current job I first invested some time to understand how different parts of our product work, understand our data and it's quality. then I was able to get the creatiove ideas for the machone learning models, that I created.
+Answer: In my current job I first invested some time to understand how different parts of our product work, understand our data and it's quality. then I was able to get the creative ideas for the machine learning models, that I created.
 
 
 Question: Tell me about a conflict in your team and how did you solve it.
@@ -172,6 +158,10 @@ Answer: 1- I believe I am a good communicator, I listen well to my team, underst
 3- Integrity: I am fair with them and put clear rules that apply for the whole team.
 4- Lead by example
 5- Have a vision for the team and and it's future which gives the team a feeling of security and purpose.
+
+
+Note:
+After Mostafa left his last Job in Hamburg - Germany, he relocated with his family to Egypt.
 
 """
 
