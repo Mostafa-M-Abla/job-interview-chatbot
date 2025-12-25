@@ -38,6 +38,9 @@ Time Frame: 10/2007 - 07/2012
 Degree: High school, I.G.C.S.E
 
 ---Work Experience---
+
+After Mostafa finished his last Job in Hamburg - Germany, he relocated with his family to Egypt.
+
 Company: Quest One
 Location: Hamburg – Germany
 Time Frame: 11/2022 – 07/2025
@@ -158,11 +161,6 @@ Answer: 1- I believe I am a good communicator, I listen well to my team, underst
 3- Integrity: I am fair with them and put clear rules that apply for the whole team.
 4- Lead by example
 5- Have a vision for the team and and it's future which gives the team a feeling of security and purpose.
-
-
-Note:
-After Mostafa left his last Job in Hamburg - Germany, he relocated with his family to Egypt.
-
 """
 
 def get_system_message():
