@@ -83,7 +83,17 @@ Tasks/responsibilities:
 
 ---Private Machine Learning Projects---        
 Apps and Code Repository are available here: mostafa-abla.com    
-  
+
+Job Market Analysis System – Multi-Agent LLM Workflow:
+•	Designed and implemented a multi-agent AI system using CrewAI to automatically collect and analyze job postings for any given job title to identify the most in-demand skills.
+•	Developed a resume analysis agent that parses a local PDF resume and compares existing skills against market demand to identify gaps and recommend high-impact skills to learn next.
+•	Orchestrated the end-to-end agent workflow and implemented LLM-as-a-Judge evaluation for output quality.
+
+RAG Research Papers Chatbot: 
+•	Developed a research assistant chatbot using a Retrieval-Augmented Generation (RAG) pipeline to answer complex questions over a curated corpus of RAG research papers.
+•	Designed and implemented a vector database and retrieval layer using Chroma, including document chunking, embedding generation, and retriever configuration to improve answer relevance.
+•	Implemented response quality evaluation using LangSmith and conducted hyperparameter tuning.
+
 Garbage Classifier - Computer Vision
 •	Built a CNN-based waste classification app in TensorFlow to automate garbage sorting into 12 categories, achieving 95% accuracy on the test set.
 •	Collected, labeled and open-sourced a comprehensive dataset of images (31,000+ downloads).
@@ -105,17 +115,20 @@ Statistical Modeling, Hypothesis Testing, Inferential Statistics, Statsmodels
 
 
 ---Technical Skills---
-• Programming Languages: Python, Java, R, C/C++
+• Generative AI: LLMs, RAG, LangChain, LlamaIndex, Ollama
+• Agentic AI: Multi-Agent Orchestration, CrewAI, LangGraph
+• LLM Evaluation and Vector Search: LangSmith, Chatbot Evaluation, FAISS, Chroma
+• Machine Learning & Deep Learning: PyTorch, TensorFlow, Scikit-learn; NLP, Computer Vision
 • Cloud & Data: AWS, Azure, Databricks, SQL
-• Machine Learning & Deep Learning: PyTorch, TensorFlow; NLP, Computer Vision
-• Generative AI: LLMs, RAG, Agentic AI, LangChain, LangGraph, LlamaIndex, Prompt Engineering
-• MLOps & Pipelines: MLflow, ETL, Docker, Azure ML Pipelines, AWS SageMaker Pipelines, CI/CD
+• MLOps & Pipelines: MLflow, ETL, Docker, Azure ML, AWS SageMaker Pipelines, CI/CD
+• Programming Languages: Python, Java, R, C/C++
 • Tools & Platforms: Power BI, Azure DevOps, Gradio, Git, JIRA, Data Visualization
 • Software Engineering & Methodologies: Agile (SCRUM), Software Architecture
 
 
+
 ---Languages---
-Arabic: Mother tongue
+Arabic: Native
 English: Fluent
 German: Fluent
 
